@@ -1,0 +1,6 @@
+{
+  "name": "動物認養平台",
+  "description": "一個活潑溫馨的動物認養網站，提供貓狗產品的照片輪播、基本資料、個性描述、健康狀態與線上認養申請功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
